@@ -1,0 +1,58 @@
+class AdminInventoryStore {
+  static final List<Map<String, dynamic>> barang = [
+    {
+      'kode': 'BK-001',
+      'nama': 'Arabika Gayo 1kg',
+      'kategori': 'Biji Kopi',
+      'stok': 14,
+      'satuan': 'kg',
+      'min': 5,
+      'harga': 185000,
+    },
+    {
+      'kode': 'BK-002',
+      'nama': 'Robusta Sidikalang 1kg',
+      'kategori': 'Biji Kopi',
+      'stok': 4,
+      'satuan': 'kg',
+      'min': 5,
+      'harga': 120000,
+    },
+    {
+      'kode': 'SK-001',
+      'nama': 'Susu UHT Full Cream',
+      'kategori': 'Susu dan Krimer',
+      'stok': 5,
+      'satuan': 'kotak',
+      'min': 10,
+      'harga': 290000,
+    },
+    {
+      'kode': 'GS-001',
+      'nama': 'Gula Pasir 1kg',
+      'kategori': 'Gula dan Sirup',
+      'stok': 22,
+      'satuan': 'kg',
+      'min': 8,
+      'harga': 17000,
+    },
+    {
+      'kode': 'GS-002',
+      'nama': 'Sirup Karamel 750ml',
+      'kategori': 'Gula dan Sirup',
+      'stok': 2,
+      'satuan': 'botol',
+      'min': 4,
+      'harga': 95000,
+    },
+    {
+      'kode': 'PS-001',
+      'nama': 'Gelas Plastik 16oz',
+      'kategori': 'Perlengkapan Sajian',
+      'stok': 8,
+      'satuan': 'pak',
+      'min': 10,
+      'harga': 42000,
+    },
+  ];
+}
